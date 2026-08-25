@@ -1,0 +1,5 @@
+{
+  "Source": "streamverse.suscripciones",
+  "DetailType": "SuscripcionActivada",
+  "Detail": "{\"tipo\":\"SUSCRIPCION_ACTIVADA\",\"usuarioId\":1,\"canal\":\"EMAIL\",\"asunto\":\"Tu suscripción está activa\",\"mensaje\":\"Ya puedes disfrutar todo el catálogo.\"}"
+}

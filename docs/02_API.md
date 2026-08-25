@@ -28,10 +28,13 @@
 ## Ejemplos con curl
 
 ```bash
-curl api/suscripciones  # ejecutar junto al host, ver docs/04_Despliegue.md
-curl -X POST http://localhost:8080/api/suscripciones -H "Content-Type: application/json" -d '{}'
 curl http://localhost:8080/api/suscripciones
+curl -X POST http://localhost:8080/api/suscripciones \
+  -H "Content-Type: application/json" \
+  -d '{"usuarioId":1,"plan":"Premium","estado":"activa","fechaRenovacion":"2026-09-25"}'
 curl http://localhost:8080/api/suscripciones/1
-curl -X PUT http://localhost:8080/api/suscripciones/1 -H "Content-Type: application/json" -d '{}'
+curl -X PUT http://localhost:8080/api/suscripciones/1 \
+  -H "Content-Type: application/json" \
+  -d '{"usuarioId":1,"plan":"Premium","estado":"cancelada","fechaRenovacion":"2026-09-25"}'
 curl -X DELETE http://localhost:8080/api/suscripciones/1
 ```

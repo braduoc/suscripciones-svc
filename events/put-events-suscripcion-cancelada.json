@@ -1,0 +1,5 @@
+{
+  "Source": "streamverse.suscripciones",
+  "DetailType": "SuscripcionCancelada",
+  "Detail": "{\"tipo\":\"SUSCRIPCION_CANCELADA\",\"usuarioId\":1,\"canal\":\"EMAIL\",\"asunto\":\"Tu suscripción fue cancelada\",\"mensaje\":\"Lamentamos verte partir. Puedes reactivar cuando quieras.\"}"
+}
